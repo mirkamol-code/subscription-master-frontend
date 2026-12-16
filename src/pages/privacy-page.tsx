@@ -76,7 +76,10 @@ export function PrivacyPage() {
 
       <LegalSection title="How we store and protect it">
         <ul>
-          <li>Data is stored in a PostgreSQL database on Amazon Web Services (AWS) and the app runs on AWS servers.</li>
+          <li>
+            Data is stored in a PostgreSQL database on a DigitalOcean server, which also runs the app. The website
+            itself is served by Vercel.
+          </li>
           <li>All traffic between your browser and the app is encrypted with HTTPS.</li>
           <li>Google refresh tokens are encrypted at rest; our own session tokens are stored only as hashes.</li>
         </ul>
@@ -90,7 +93,11 @@ export function PrivacyPage() {
             when you disconnect.
           </li>
           <li>
-            <strong>Amazon Web Services</strong>: hosting and database.
+            <strong>DigitalOcean</strong>: app server and database.
+          </li>
+          <li>
+            <strong>Vercel</strong>: serves the website; receives your IP address and browser details when you load a
+            page.
           </li>
           <li>
             <strong>ip-api.com</strong>: receives your IP address when you sign in, to look up the approximate city
