@@ -82,6 +82,12 @@ export function PrivacyPage() {
           </li>
           <li>All traffic between your browser and the app is encrypted with HTTPS.</li>
           <li>Google refresh tokens are encrypted at rest; our own session tokens are stored only as hashes.</li>
+          <li>
+            Access to the server is restricted: it accepts SSH logins with keys only (password and root password
+            logins are disabled), a firewall allows nothing but web traffic and SSH, and the database cannot be
+            reached from the internet. Encryption keys and database credentials are kept out of the code as
+            protected secrets.
+          </li>
         </ul>
       </LegalSection>
 
